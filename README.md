@@ -9,6 +9,16 @@ A minimalist, elegant, and highly functional Progressive Web App (PWA) designed 
 
 ---
 
+### Rotating artwork / 轮换背景
+
+Spring, summer, autumn and winter rotate every five minutes by local clock time. On days 1–15 of the first regular lunar month, two paintings of the current zodiac animal follow winter. Browsing other months does not change the rotation. The English year heading follows the same lunar year as the Chinese headings.
+
+四季背景按设备本地时间每五分钟轮换一次。农历正月初一至十五，冬景之后另有当年生肖的水墨画和喜庆画。浏览其他月份不会改变轮换顺序。英文生肖年份与中文显示同步。
+
+The service worker caches the 28 local WebP files on the first successful online installation or update. Keep the calendar online until caching finishes. A missing image leaves the current painting or theme colour in place. Enable reduced motion on your device to disable background fades.
+
+首次在线安装或更新成功后，应用会缓存全部 28 张本地 WebP 图片。缓存完成前请保持联网。图片加载失败时，保留当前背景或主题底色。开启设备的「减少动态效果」即可停用背景渐变。
+
 ### 💡 Preview / 预览
 
 | 简体中文 (Simplified) | 繁體中文 (Traditional) | English (English) |
