@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lunar-clock-2026-12-25-v12';
+const CACHE_NAME = 'lunar-clock-2026-12-25-v13';
 const animals = ['rat', 'ox', 'tiger', 'rabbit', 'dragon', 'snake',
                  'horse', 'goat', 'monkey', 'rooster', 'dog', 'pig'];
 const artwork = ['spring', 'summer', 'autumn', 'winter',

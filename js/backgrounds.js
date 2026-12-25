@@ -7,13 +7,17 @@ window.calendarArt = (() => {
     ]);
     const seasons = ['spring', 'summer', 'autumn', 'winter'];
 
+    const regular = ['spring', 'summer', 'ink', 'autumn', 'winter', 'festive'];
+    const newYear = ['spring', 'ink', 'summer', 'festive', 'autumn', 'ink', 'winter', 'festive'];
+
     function select(now, lunar) {
         const animal = animals.get(lunar.getYearShengXiao());
         const day = lunar.getDay();
-        const festive = animal && lunar.getMonth() === 1 && day >= 1 && day <= 15;
+        const isNewYear = lunar.getMonth() === 1 && day >= 1 && day <= 15;
+        const playlist = !animal ? seasons : (isNewYear ? newYear : regular);
         const minutes = now.getHours() * 60 + now.getMinutes();
-        const slot = Math.floor(minutes / 5) % (festive ? 6 : 4);
-        const name = seasons[slot] || animal.toLowerCase() + (slot === 4 ? '-ink' : '-festive');
+        const entry = playlist[Math.floor(minutes / 5) % playlist.length];
+        const name = entry === 'ink' || entry === 'festive' ? animal.toLowerCase() + '-' + entry : entry;
         return { animal, name };
     }
 
