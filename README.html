@@ -60,6 +60,10 @@
     img {
       max-width: 100%;
     }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
     h1, h2, h3, h4, h5, h6 {
       margin-top: 1.4em;
     }
@@ -103,8 +107,8 @@
      overflow: visible;
     }
     hr {
-      background-color: #1a1a1a;
       border: none;
+      border-top: 1px solid #1a1a1a;
       height: 1px;
       margin: 1em 0;
     }
@@ -183,6 +187,20 @@ English.</p>
 <p><strong>🔗 Live Demo / 访问链接:</strong> <a
 href="https://ytlim1.github.io/ChineseClockCalendar/">https://ytlim1.github.io/ChineseClockCalendar/</a></p>
 <hr />
+<h3 id="rotating-artwork-轮换背景">Rotating artwork / 轮换背景</h3>
+<p>Spring, summer, autumn and winter rotate every five minutes by local
+clock time. On days 1–15 of the first regular lunar month, two paintings
+of the current zodiac animal follow winter. Browsing other months does
+not change the rotation. The English year heading follows the same lunar
+year as the Chinese headings.</p>
+<p>四季背景按设备本地时间每五分钟轮换一次。农历正月初一至十五，冬景之后另有当年生肖的水墨画和喜庆画。浏览其他月份不会改变轮换顺序。英文生肖年份与中文显示同步。</p>
+<p>The service worker caches the 28 local WebP files on the first
+successful online installation or update. Keep the calendar online until
+caching finishes. A missing image leaves the current painting or theme
+colour in place. Enable reduced motion on your device to disable
+background fades.</p>
+<p>首次在线安装或更新成功后，应用会缓存全部 28 张本地 WebP
+图片。缓存完成前请保持联网。图片加载失败时，保留当前背景或主题底色。开启设备的「减少动态效果」即可停用背景渐变。</p>
 <h3 id="preview-预览">💡 Preview / 预览</h3>
 <table>
 <colgroup>
@@ -191,14 +209,14 @@ href="https://ytlim1.github.io/ChineseClockCalendar/">https://ytlim1.github.io/C
 <col style="width: 33%" />
 </colgroup>
 <thead>
-<tr class="header">
+<tr>
 <th style="text-align: center;">简体中文 (Simplified)</th>
 <th style="text-align: center;">繁體中文 (Traditional)</th>
 <th style="text-align: center;">English (English)</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td style="text-align: center;"><img src="screenshot_simp.png"
 alt="Simplified Mode" /></td>
 <td style="text-align: center;"><img src="screenshot_trad.png"
