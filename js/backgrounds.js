@@ -38,12 +38,19 @@ window.calendarArt = (() => {
             next.src = './assets/backgrounds/' + name + '.webp';
             await next.decode();
             if (token !== generation) return;
+            const zodiac = /-(ink|festive)$/.test(name);
+            next.classList.toggle('zodiac', zodiac);
             layers[1 - active].replaceWith(next);
             layers[1 - active] = next;
             // Establish the initial opacity before starting the transition.
             getComputedStyle(next).opacity;
             layers[active].classList.remove('visible');
             next.classList.add('visible');
+            // Reuse the decoded painting behind the portrait calendar.
+            const scenery = next.parentElement;
+            if (zodiac) scenery.style.setProperty('--zodiac-art', 'url("' + next.src + '")');
+            else scenery.style.removeProperty('--zodiac-art');
+            scenery.classList.toggle('showing-zodiac', zodiac);
             active = 1 - active;
             current = name;
         } catch {
