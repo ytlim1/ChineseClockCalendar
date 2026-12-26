@@ -2,12 +2,15 @@ name: Convert README to HTML
 
 on:
   push:
+    branches:
+      - main
     paths:
       - 'README.md'
   workflow_dispatch:
 
 jobs:
   convert_readme:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write
