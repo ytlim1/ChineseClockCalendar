@@ -1,6 +1,8 @@
 # 🏮 Diaspora-Friendly Lunar Calendar & Clock (PWA)
 # 🏮 侨胞友好型农历时钟与月历 (PWA)
 
+[![Calendar rotation test](https://github.com/ytlim1/ChineseClockCalendar/actions/workflows/rotation.yml/badge.svg?branch=main)](https://github.com/ytlim1/ChineseClockCalendar/actions/workflows/rotation.yml)
+
 A minimalist, elegant, and highly functional Progressive Web App (PWA) designed for the global Chinese diaspora. This tool bridges traditional Chinese timekeeping with modern life, offering seamless localization across Simplified Chinese, Traditional Chinese, and English.
 
 这是一个极简、优雅且功能强大的渐进式 Web 应用 (PWA)，专为全球华人侨胞设计。该工具将传统时辰与现代生活相结合，支持简体中文、繁体中文和英文的无缝切换。
