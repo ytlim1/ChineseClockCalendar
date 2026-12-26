@@ -19,6 +19,12 @@ The service worker caches the 28 local WebP files on the first successful online
 
 首次在线安装或更新成功后，应用会缓存全部 28 张本地 WebP 图片。缓存完成前请保持联网。图片加载失败时，保留当前背景或主题底色。开启设备的「减少动态效果」即可停用背景渐变。
 
+### Phone portrait view (v14) / 手机竖屏显示（v14）
+
+On smaller phones in portrait orientation, both zodiac paintings extend across the screen beneath the calendar. The compact layout leaves extra room for the artwork. If the monthly calendar is expanded, scroll down to view the painting below it. The five-minute rotation and desktop and landscape layouts are unchanged.
+
+手机竖屏显示时，水墨和喜庆生肖画均可在日历下方铺满屏幕宽度。较小的屏幕采用更紧凑的布局，为画作留出更多空间。展开月历后，向下滚动即可欣赏下方的生肖画。五分钟轮换规则、桌面及横屏布局保持不变。
+
 ### 💡 Preview / 预览
 
 | 简体中文 (Simplified) | 繁體中文 (Traditional) | English (English) |
@@ -46,25 +52,31 @@ The service worker caches the 28 local WebP files on the first successful online
 
 ### 📲 Mobile Installation / 手机安装指南 (PWA)
 
-#### **For iOS (Safari) / 苹果浏览器 (Safari)**
-1. **Open**: Launch Safari and go to the [Live Demo](https://ytlim1.github.io/ChineseClockCalendar/).  
-   **打开**: 使用 Safari 浏览器访问应用链接。
-2. **Share**: Tap the **Share** button (the square with an upward arrow) at the bottom of the screen.  
-   **分享**: 点击屏幕底部的“分享”图标（方框加向上箭头的图标）。
-3. **Add**: Scroll down and select **"Add to Home Screen"**.  
-   **添加**: 向上滑动菜单，选择“添加到主屏幕”。
-4. **Confirm**: Tap **Add** in the top-right corner to finish.  
-   **确认**: 点击右上角的“添加”按钮即可完成。
+#### **For iPhone (Safari) / 苹果 iPhone（Safari）**
 
-#### **For Android (Chrome) / 安卓浏览器 (Chrome)**
-1. **Open**: Launch Chrome and go to the [Live Demo](https://ytlim1.github.io/ChineseClockCalendar/).  
-   **打开**: 使用 Chrome 浏览器访问应用链接。
-2. **Menu**: Tap the **three dots** icon in the top-right corner.  
-   **菜单**: 点击右上角的“三个点”菜单按钮。
-3. **Install**: Select **"Install App"** or **"Add to Home Screen"**.  
-   **安装**: 选择“安装应用”或“添加到主屏幕”。
-4. **Confirm**: Follow the on-screen prompts to confirm the installation.  
-   **确认**: 按照屏幕提示确认安装即可。
+1. **Open**: Visit the [Lunar Calendar & Clock](https://ytlim1.github.io/ChineseClockCalendar/) in Safari.\
+   **打开**：使用 Safari 浏览器访问农历时钟与月历。
+2. **Share**: Open Safari's Share menu (the square with an upward arrow).\
+   **分享**：打开 Safari 的分享菜单（带向上箭头的方框）。
+3. **Add to Home Screen**: Choose **Add to Home Screen**. If the **Open as Web App** switch is available, turn it on for the app-style experience.\
+   **添加到主屏幕**：选择“添加到主屏幕”。如有“作为网页 App 打开”选项，请开启，以独立网页应用的方式使用。
+4. **Confirm**: Tap **Add**. Open the new icon from your Home Screen while still connected to the internet.\
+   **确认**：点击“添加”，然后在保持联网的情况下，从主屏幕点击新图标打开日历。
+
+#### **For Android (Chrome) / 安卓手机（Chrome）**
+
+1. **Open**: Visit the [Lunar Calendar & Clock](https://ytlim1.github.io/ChineseClockCalendar/) in Chrome.\
+   **打开**：使用 Chrome 浏览器访问农历时钟与月历。
+2. **Menu**: Tap the three-dot menu beside the address bar.\
+   **菜单**：点击地址栏旁的三个点。
+3. **Add**: Choose **Install and create shortcut** or **Add to Home screen**, depending on your Chrome version. Select **Install** if it is offered; otherwise create a shortcut. A shortcut may reopen the calendar in Chrome rather than as a standalone app.\
+   **添加**：根据 Chrome 版本，选择“安装并创建快捷方式”或“添加到主屏幕”。如有“安装”选项，请选择安装；否则创建快捷方式即可。快捷方式可能会在 Chrome 中打开日历，而非独立应用。
+4. **Confirm**: Follow the on-screen instructions, then open the new icon while still connected to the internet.\
+   **确认**：按照屏幕提示完成添加，然后在保持联网的情况下点击新图标打开日历。
+
+**Offline use / 离线使用：** On either device, allow the first online load or update to finish before trying offline. Once caching succeeds, the calendar and all 28 paintings can be used without a connection. If a new version is not yet visible, reopen it online and allow the update to finish.
+
+首次在线打开或更新时，请保持联网，直至缓存完成。缓存成功后，离线时也可使用日历及欣赏全部 28 幅画作。如尚未看到新版本，请联网重新打开并等待更新完成。
 
 ---
 
