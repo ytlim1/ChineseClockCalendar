@@ -11,7 +11,7 @@ A minimalist, elegant, and highly functional Progressive Web App (PWA) designed 
 
 ### Rotating artwork / 轮换背景
 
-Backgrounds change every five minutes by local clock time. Normally, two seasonal paintings are followed by one painting of the current lunar year’s animal. On days 1–15 of the first regular lunar month, seasonal and zodiac paintings alternate. The seasons stay in order, and the animal alternates between ink and festive styles. Browsing other months does not affect the rotation. The English and Chinese headings follow the same lunar year.
+Backgrounds change every minute by local clock time. Normally, two seasonal paintings are followed by one painting of the current lunar year’s animal. On days 1–15 of the first regular lunar month, seasonal and zodiac paintings alternate. The seasons stay in order, and the animal alternates between ink and festive styles. Browsing other months does not affect the rotation. The English and Chinese headings follow the same lunar year.
 
 背景按设备本地时间每五分钟轮换一次。平时每两幅四季风景画之后展示一幅当年生肖画。农历正月初一至十五，风景画与生肖画逐幅交替展示。风景画按春夏秋冬的顺序循环，生肖画则在水墨和喜庆两种风格之间轮换。浏览其他月份不会改变轮换顺序。中英文生肖年份同步更新。
 
@@ -21,7 +21,7 @@ The service worker caches the 28 local WebP files on the first successful online
 
 ### Phone portrait view (v14) / 手机竖屏显示（v14）
 
-On smaller phones in portrait orientation, both zodiac paintings extend across the screen beneath the calendar. The compact layout leaves extra room for the artwork. If the monthly calendar is expanded, scroll down to view the painting below it. The five-minute rotation and desktop and landscape layouts are unchanged.
+On smaller phones in portrait orientation, both zodiac paintings extend across the screen beneath the calendar. The compact layout leaves extra room for the artwork. If the monthly calendar is expanded, scroll down to view the painting below it. Desktop and landscape layouts are unchanged.
 
 手机竖屏显示时，水墨和喜庆生肖画均可在日历下方铺满屏幕宽度。较小的屏幕采用更紧凑的布局，为画作留出更多空间。展开月历后，向下滚动即可欣赏下方的生肖画。五分钟轮换规则、桌面及横屏布局保持不变。
 

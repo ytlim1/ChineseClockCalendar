@@ -16,7 +16,7 @@ window.calendarArt = (() => {
         const isNewYear = lunar.getMonth() === 1 && day >= 1 && day <= 15;
         const playlist = !animal ? seasons : (isNewYear ? newYear : regular);
         const minutes = now.getHours() * 60 + now.getMinutes();
-        const entry = playlist[Math.floor(minutes / 5) % playlist.length];
+        const entry = playlist[minutes % playlist.length];
         const name = entry === 'ink' || entry === 'festive' ? animal.toLowerCase() + '-' + entry : entry;
         return { animal, name };
     }
